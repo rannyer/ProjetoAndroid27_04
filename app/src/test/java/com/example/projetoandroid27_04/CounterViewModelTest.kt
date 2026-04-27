@@ -4,6 +4,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
+
 class CounterViewModelTest {
 
 
@@ -35,9 +36,8 @@ class CounterViewModelTest {
         viewModel.reset()
 
         assertEquals(0, viewModel.count.value)
-
-
     }
+
 
 
 
